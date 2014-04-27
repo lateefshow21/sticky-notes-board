@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sticky Notes</title>
+  <style>
+    body { background: #f1c40f; padding: 40px; min-height: 100vh; }
+    .board { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+    .note { background: #ffeb3b; padding: 20px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transform: rotate(-2deg); }
+    .note:nth-child(2) { transform: rotate(3deg); background: #ff9800; }
+    .note:nth-child(3) { transform: rotate(-1deg); background: #4caf50; color: white; }
+  </style>
+</head>
+<body>
+  <div class="board">
+    <div class="note"><strong>Learn CSS Grid</strong></div>
+    <div class="note"><strong>Build Robot</strong></div>
+    <div class="note"><strong>Deploy App</strong></div>
+  </div>
+</body>
+</html>
